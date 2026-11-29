@@ -5,9 +5,14 @@
 | 項目 | 内容 |
 |---|---|
 | 画面名 | Todoリスト画面 |
+| 画面名（英語） | todo_list_screen |
 | 画面ID | SCR-002 |
 | URL | `/todoList` |
 | 目的 | ログイン中ユーザーのTodoを一覧表示し、追加・編集・完了・削除を行う。 |
+
+### 画面レイアウト
+
+![Todoリスト画面レイアウト](./screenImage/SCR-002_Todo_List_Screen.png)
 
 ## 2. 画面項目
 
